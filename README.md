@@ -26,7 +26,7 @@ Backend-leaning full-stack engineer with an MSc in Artificial Intelligence. I sh
 ### Open source
 
 - **[munder-difflin](https://github.com/HarnessMD/munder-difflin)** (10k+ ⭐), a local, multi-provider app for running coding agents: 2 merged PRs fixing skill installs and onboarding. [My PRs](https://github.com/HarnessMD/munder-difflin/pulls?q=is%3Apr+author%3AVasilispapg)
-- **[PhoneBox](https://github.com/ersinkoc/phonebox)** (13k+ ⭐), which turns an old Android phone into a desk panel: 28 merged PRs, top 5 of 150 contributors. [My PRs](https://github.com/ersinkoc/phonebox/pulls?q=is%3Apr+author%3AVasilispapg)
+- **[PhoneBox](https://github.com/ersinkoc/phonebox)** (13k+ ⭐), which turns an old Android phone into a desk panel: 28 merged PRs, #2 contributor after the maintainer. [My PRs](https://github.com/ersinkoc/phonebox/pulls?q=is%3Apr+author%3AVasilispapg)
 - **[claude-handoff](https://github.com/Vasilispapg/claude-handoff)** ⚡ my own CLI, [on PyPI](https://pypi.org/project/claude-handoff/). One command, `chf`, rescues any Claude Code session (even a crashed one) into a clean `handoff.md` that Gemini, GPT or a fresh Claude can pick up with no extra prompting. It also distills your whole history into permanent project memory. Zero dependencies, works offline, redacts secrets.
 
 <picture>
